@@ -6,7 +6,7 @@ agent-rules is an [Agent Skill](https://agentskills.io) tested with Claude Code.
 
 I'm [Simone Lovera](https://simonelovera.com/agent-rules), and these are the rules I use to build software with coding agents, published as Agent Skills. The sister project, [product-rules](https://github.com/simojam93/product-rules), has my rules for building products.
 
-<!-- TODO: the intro text from the site page (https://simonelovera.com/agent-rules) goes here. It is being written separately. -->
+The rule I'd keep if I could keep only one came from my own iPhone app. On 28 November every test was green, and the build on my phone still froze, three times. Since then the phone is the last test: no build reaches it until it passes the tests, a walk through every screen in the simulator, a check of the data on the phone and a live run with every connected device on. The longer story is on the [Agent rules page](https://simonelovera.com/agent-rules).
 
 [Get started](#get-started) · [The method](skills/agent-rules/SKILL.md) · [Templates](skills/agent-rules/references/templates.md) · [Install options](docs/install.md) · [Issues](https://github.com/simojam93/agent-rules/issues)
 
