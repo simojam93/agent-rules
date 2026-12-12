@@ -1,0 +1,7 @@
+# os and editor
+.DS_Store
+*.log
+
+# environment files: real values never enter the repository
+.env*
+!.env.example
